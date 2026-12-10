@@ -60,13 +60,15 @@ The arrows show the recommended order, not a requirement: every Claude exam list
 
 All figures come from the current official exam guide for each exam. Fees are list prices in US dollars before any partner discount.
 
-| Code | Official name | Role | Level | Items | Time | Pass mark | Fee (USD) | Guide version | Validity |
-|---|---|---|---|---|---|---|---|---|---|
-| [**CCAO-F**](ccao-f/) | Claude Certified Associate – Foundations | Associate | Foundations | 70 (60 scored, 10 unscored) | 120 min | 720 / 1,000 | 99 | 1.1, effective Dec 7, 2026 | 12 months |
-| [**CCDV-F**](ccdv-f/) | Claude Certified Developer – Foundations | Developer | Foundations | 70 (60 scored, 10 unscored) | 120 min | 720 / 1,000 | 125 | 1.1, effective Dec 7, 2026 | 12 months |
-| [**CCDV-P**](ccdv-p/) | Claude Certified Developer – Professional | Developer | Professional | 70 (60 scored, 10 unscored) | 120 min | 720 / 1,000 | 175 | 1.0, effective Nov 2026 | 12 months |
-| [**CCAR-F**](ccar-f/) | Claude Certified Architect – Foundations | Architect | Foundations | 60, in 4 scenarios drawn from a bank of 6 | 120 min | 720 / 1,000 | 125 | 1.1, effective Nov 2026 | 12 months |
-| [**CCAR-P**](ccar-p/) | Claude Certified Architect – Professional | Architect | Professional | 70 (60 scored, 10 unscored) | 120 min | 720 / 1,000 | 175 | 1.1, effective Dec 7, 2026 | 12 months |
+| Exam | Level | Items | Pass | Fee | Guide |
+|---|---|---|---|---|---|
+| [**CCAO‑F**](ccao-f/)<br/>Associate | Foundations | 70 (60 scored) | 720 | $99 | v1.1, Dec 7, 2026 |
+| [**CCDV‑F**](ccdv-f/)<br/>Developer | Foundations | 70 (60 scored) | 720 | $125 | v1.1, Dec 7, 2026 |
+| [**CCDV‑P**](ccdv-p/)<br/>Developer | Professional | 70 (60 scored) | 720 | $175 | v1.0, Nov 2026 |
+| [**CCAR‑F**](ccar-f/)<br/>Architect | Foundations | 60 (4 of 6 scenarios) | 720 | $125 | v1.1, Nov 2026 |
+| [**CCAR‑P**](ccar-p/)<br/>Architect | Professional | 70 (60 scored) | 720 | $175 | v1.1, Dec 7, 2026 |
+
+All five exams last **120 minutes**, report a scaled score on **100 to 1,000** (pass at 720), list fees in **US dollars** before any partner discount, and award a credential valid for **12 months**. Official names: Claude Certified Associate – Foundations, Claude Certified Developer – Foundations, Claude Certified Developer – Professional, Claude Certified Architect – Foundations, Claude Certified Architect – Professional.
 
 What the five exams share:
 
