@@ -1,0 +1,28 @@
+{
+  "name": "claude-certification-guide",
+  "owner": "Exoxfanel",
+  "description": "Claude certification study guide (2026) for all 5 Anthropic exams: Claude Certified Associate, Developer and Architect (CCAO-F, CCDV-F, CCDV-P, CCAR-F, CCAR-P). Domains and weights, fees, pass mark, Dec 7 2026 changes, registration, study plans, sample questions. Independent, no dumps.",
+  "homepage": "https://www.analystengineering.com/certifications",
+  "topics": [
+    "claude",
+    "anthropic",
+    "claude-certification",
+    "ccao-f",
+    "ccdv-f",
+    "ccdv-p",
+    "ccar-f",
+    "ccar-p",
+    "exam-guide",
+    "study-guide",
+    "certification",
+    "practice-exam",
+    "ai-certification",
+    "llm",
+    "mcp",
+    "claude-code",
+    "claude-agent-sdk",
+    "prompt-engineering",
+    "generative-ai",
+    "anthropic-claude"
+  ]
+}
